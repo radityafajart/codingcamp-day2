@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daftar Pekerjaan Hari Senin</title>
+
+  <!-- Tailwind CSS v4 (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style type="text/tailwindcss">
+    @theme {
+      --color-brand: #6366f1;
+      --color-brand-dark: #4f46e5;
+      --font-sans: 'Inter', sans-serif;
+    }
+  </style>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-indigo-50 via-white to-purple-50 font-sans py-12 px-4">
+
+  <div class="max-w-2xl mx-auto">
+
+    <!-- Header -->
+    <div class="mb-8 text-center">
+      <span class="inline-block bg-indigo-100 text-indigo-700 text-sm font-semibold px-4 py-1 rounded-full mb-3">
+        📅 Senin
+      </span>
+      <h1 class="text-4xl font-bold text-gray-900 tracking-tight">Daftar Pekerjaan</h1>
+      <p class="mt-2 text-gray-500 text-base">Selesaikan satu per satu, tetap fokus!</p>
+    </div>
+
+    <!-- Card -->
+    <div class="bg-white rounded-3xl shadow-xl shadow-indigo-100 overflow-hidden border border-gray-100">
+
+      <!-- Card Header -->
+      <div class="bg-gradient-to-r from-indigo-500 to-purple-500 px-6 py-4 flex items-center justify-between">
+        <span class="text-white font-semibold text-lg">📋 To-Do List</span>
+        <span class="bg-white/20 text-white text-sm font-medium px-3 py-1 rounded-full">8 tugas</span>
+      </div>
+
+      <!-- List -->
+      <ul class="divide-y divide-gray-100">
+
+        <li class="flex items-start gap-4 px-6 py-4 hover:bg-indigo-50/40 transition-colors group">
+          <span class="mt-0.5 w-7 h-7 flex items-center justify-center rounded-full bg-indigo-100 text-indigo-600 font-bold text-sm shrink-0 group-hover:bg-indigo-200 transition-colors">1</span>
+          <div>
+            <p class="font-semibold text-gray-800">Morning stand-up meeting</p>
+            <p class="text-sm text-gray-400 mt-0.5">08:00 – 08:30 · Sinkronisasi progress tim</p>
+          </div>
+          <span class="ml-auto shrink-0 text-xs font-medium bg-yellow-100 text-yellow-700 px-2.5 py-1 rounded-full self-center">Urgent</span>
+        </li>
+
+        <li class="flex items-start gap-4 px-6 py-4 hover:bg-indigo-50/40 transition-colors group">
+          <span class="mt-0.5 w-7 h-7 flex items-center justify-center rounded-full bg-indigo-100 text-indigo-600 font-bold text-sm shrink-0 group-hover:bg-indigo-200 transition-colors">2</span>
+          <div>
+            <p class="font-semibold text-gray-800">Review laporan mingguan</p>
+            <p class="text-sm text-gray-400 mt-0.5">09:00 – 10:00 · Evaluasi hasil minggu lalu</p>
+          </div>
+          <span class="ml-auto shrink-0 text-xs font-medium bg-blue-100 text-blue-700 px-2.5 py-1 rounded-full self-center">Rutin</span>
+        </li>
+
+        <li class="flex items-start gap-4 px-6 py-4 hover:bg-indigo-50/40 transition-colors group">
+          <span class="mt-0.5 w-7 h-7 flex items-center justify-center rounded-full bg-indigo-100 text-indigo-600 font-bold text-sm shrink-0 group-hover:bg-indigo-200 transition-colors">3</span>
+          <div>
+            <p class="font-semibold text-gray-800">Kerjakan fitur login</p>
+            <p class="text-sm text-gray-400 mt-0.5">10:00 – 12:00 · Implementasi autentikasi JWT</p>
+          </div>
+          <span class="ml-auto shrink-0 text-xs font-medium bg-purple-100 text-purple-700 px-2.5 py-1 rounded-full self-center">Dev</span>
+        </li>
+
+        <li class="flex items-start gap-4 px-6 py-4 hover:bg-indigo-50/40 transition-colors group">
+          <span class="mt-0.5 w-7 h-7 flex items-center justify-center rounded-full bg-indigo-100 text-indigo-600 font-bold text-sm shrink-0 group-hover:bg-indigo-200 transition-colors">4</span>
+          <div>
+            <p class="font-semibold text-gray-800">Makan siang & istirahat</p>
+            <p class="text-sm text-gray-400 mt-0.5">12:00 – 13:00 · Recharge energi</p>
+          </div>
+          <span class="ml-auto shrink-0 text-xs font-medium bg-green-100 text-green-700 px-2.5 py-1 rounded-full self-center">Break</span>
+        </li>
+
+        <li class="flex items-start gap-4 px-6 py-4 hover:bg-indigo-50/40 transition-colors group">
+          <span class="mt-0.5 w-7 h-7 flex items-center justify-center rounded-full bg-indigo-100 text-indigo-600 font-bold text-sm shrink-0 group-hover:bg-indigo-200 transition-colors">5</span>
+          <div>
+            <p class="font-semibold text-gray-800">Code review pull request</p>
+            <p class="text-sm text-gray-400 mt-0.5">13:00 – 14:00 · Review PR rekan tim</p>
+          </div>
+          <span class="ml-auto shrink-0 text-xs font-medium bg-purple-100 text-purple-700 px-2.5 py-1 rounded-full self-center">Dev</span>
+        </li>
+
+        <li class="flex items-start gap-4 px-6 py-4 hover:bg-indigo-50/40 transition-colors group">
+          <span class="mt-0.5 w-7 h-7 flex items-center justify-center rounded-full bg-indigo-100 text-indigo-600 font-bold text-sm shrink-0 group-hover:bg-indigo-200 transition-colors">6</span>
+          <div>
+            <p class="font-semibold text-gray-800">Rapat dengan klien</p>
+            <p class="text-sm text-gray-400 mt-0.5">14:00 – 15:00 · Presentasi desain UI baru</p>
+          </div>
+          <span class="ml-auto shrink-0 text-xs font-medium bg-yellow-100 text-yellow-700 px-2.5 py-1 rounded-full self-center">Urgent</span>
+        </li>
+
+        <li class="flex items-start gap-4 px-6 py-4 hover:bg-indigo-50/40 transition-colors group">
+          <span class="mt-0.5 w-7 h-7 flex items-center justify-center rounded-full bg-indigo-100 text-indigo-600 font-bold text-sm shrink-0 group-hover:bg-indigo-200 transition-colors">7</span>
+          <div>
+            <p class="font-semibold text-gray-800">Update dokumentasi API</p>
+            <p class="text-sm text-gray-400 mt-0.5">15:00 – 16:00 · Sinkronkan docs dengan endpoint baru</p>
+          </div>
+          <span class="ml-auto shrink-0 text-xs font-medium bg-blue-100 text-blue-700 px-2.5 py-1 rounded-full self-center">Rutin</span>
+        </li>
+
+        <li class="flex items-start gap-4 px-6 py-4 hover:bg-indigo-50/40 transition-colors group">
+          <span class="mt-0.5 w-7 h-7 flex items-center justify-center rounded-full bg-indigo-100 text-indigo-600 font-bold text-sm shrink-0 group-hover:bg-indigo-200 transition-colors">8</span>
+          <div>
+            <p class="font-semibold text-gray-800">Daily report & planning besok</p>
+            <p class="text-sm text-gray-400 mt-0.5">16:00 – 17:00 · Catat progres & susun rencana Selasa</p>
+          </div>
+          <span class="ml-auto shrink-0 text-xs font-medium bg-blue-100 text-blue-700 px-2.5 py-1 rounded-full self-center">Rutin</span>
+        </li>
+
+      </ul>
+
+      <!-- Footer -->
+      <div class="bg-gray-50 px-6 py-4 flex items-center justify-between border-t border-gray-100">
+        <p class="text-sm text-gray-400">Total: <span class="font-semibold text-gray-600">8 tugas</span></p>
+        <div class="flex gap-2 text-xs font-medium">
+          <span class="bg-yellow-100 text-yellow-700 px-2.5 py-1 rounded-full">2 Urgent</span>
+          <span class="bg-purple-100 text-purple-700 px-2.5 py-1 rounded-full">2 Dev</span>
+          <span class="bg-blue-100 text-blue-700 px-2.5 py-1 rounded-full">3 Rutin</span>
+          <span class="bg-green-100 text-green-700 px-2.5 py-1 rounded-full">1 Break</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer text -->
+    <p class="text-center text-gray-400 text-sm mt-6">✨ Semangat menjalani hari Senin!</p>
+  </div>
+
+</body>
+</html>
